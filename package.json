@@ -38,7 +38,7 @@
     "lodash.pick": "^4.2.0",
     "lodash.uniq": "^4.2.1",
     "long": "^4.0.0",
-    "node-forge": "^0.7.1",
+    "node-forge": "^1.4.0",
     "react-zlib-js": "^1.0.4",
     "uuid": "^3.0.1"
   },
@@ -59,7 +59,7 @@
     "istanbul": "^0.4.0",
     "jose-cookbook": "git+https://github.com/ietf-jose/cookbook.git",
     "json-loader": "^0.5.4",
-    "karma": "^2.0.0",
+    "karma": "^6.4.4",
     "karma-chrome-launcher": "^2.0.0",
     "karma-coverage": "^1.1.1",
     "karma-firefox-launcher": "^1.0.1",
